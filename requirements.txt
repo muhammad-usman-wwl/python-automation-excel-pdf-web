@@ -1,0 +1,5 @@
+openpyxl
+reportlab
+pypdf
+requests
+beautifulsoup4
